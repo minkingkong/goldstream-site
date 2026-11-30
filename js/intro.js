@@ -1,12 +1,13 @@
 /* Home intro (slide 01).
    Black fades up into the tilted poster wall while the GOLDSTREAM letters
-   rise one by one, then ENTERTAINMENT, and the logo holds.
+   rise one by one, then the second word (ENM), and the logo holds.
+   Works with a one-line mark (GOLDSTREAM ENM) and with the older two-line one.
    The letters are cut from the original logo PNG (its own pixels decide where each letter is),
    so the mark is never redrawn. Timing lives in CSS (.hi.is-play ...); this file only builds
    the letters and restarts the sequence. */
 (function () {
   "use strict";
-  var SRC = "assets/img/logo-goldstream.png";
+  var SRC = "assets/img/logo-enm.png";
   var geo = null, waiting = [];
 
   /* find the two word bands and every letter inside them; letters that touch get split
@@ -23,7 +24,9 @@
     for (y = 0; y <= H; y++) { var f = y < H && rows[y] > 0; if (f && st < 0) st = y; if (!f && st >= 0) { bands.push([st, y]); st = -1; } }
     bands.sort(function (a, b) { return (b[1] - b[0]) - (a[1] - a[0]); });
     var two = bands.slice(0, 2).sort(function (a, b) { return a[0] - b[0]; });
-    if (two.length < 2) return null;
+    if (!two.length) return null;
+    /* a second band counts only if it is a real line of text, not a stray speck */
+    if (two.length > 1 && (two[1][1] - two[1][0]) < (two[0][1] - two[0][0]) * 0.25) two = [two[0]];
     function letters(y0, y1, expect) {
       var sum = [], out = [], s0 = -1;
       for (x = 0; x < W; x++) { var n = 0; for (var yy = y0; yy < y1; yy++) if (on(x, yy)) n++; sum.push(n); }
@@ -36,8 +39,15 @@
       }
       return out.map(function (q) { return [q[0] / W, q[1] / W]; });
     }
+    var px = [1.5 / W, 1.5 / H];
+    if (two.length === 1) {
+      /* one line: GOLDSTREAM (10) + ENM (3); the first ten rise as one group, the rest after */
+      var band = { y0: two[0][0] / H, y1: two[0][1] / H };
+      var all = letters(two[0][0], two[0][1], 13);
+      return { px: px, top: { y0: band.y0, y1: band.y1, letters: all.slice(0, 10) }, bot: { y0: band.y0, y1: band.y1, letters: all.slice(10) } };
+    }
     return {
-      px: [1.5 / W, 1.5 / H],
+      px: px,
       top: { y0: two[0][0] / H, y1: two[0][1] / H, letters: letters(two[0][0], two[0][1], 10) },
       bot: { y0: two[1][0] / H, y1: two[1][1] / H, letters: letters(two[1][0], two[1][1], 13) }
     };

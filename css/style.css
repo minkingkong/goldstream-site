@@ -94,7 +94,7 @@ ul { list-style: none; }
   backdrop-filter: blur(10px);
   transition: background 0.45s var(--ease), color 0.45s var(--ease), transform 0.5s var(--ease);
 }
-.hd__logo { position: relative; display: block; width: clamp(128px, 11vw, 190px); height: auto; }
+.hd__logo { position: relative; display: block; width: clamp(150px, 13vw, 230px); height: auto; }
 .hd__logo img { width: 100%; height: auto; transition: opacity 0.4s var(--ease); }
 .hd__logo .is-light { position: absolute; inset: 0; opacity: 0; }
 .hd__nav { display: flex; gap: clamp(26px, 3vw, 48px); }
@@ -380,8 +380,8 @@ ul { list-style: none; }
   position: absolute;
   left: 50%; top: 50%;
   z-index: 2;
-  width: min(56vw, 900px);
-  aspect-ratio: 774 / 170;
+  width: min(70vw, 1040px);
+  aspect-ratio: 1122 / 107;
   transform: translate(-50%, -50%);
 }
 .hi__logo { display: none; width: 100%; height: auto; }
@@ -417,7 +417,7 @@ ul { list-style: none; }
 .hi.is-done .hi__fade { opacity: 0; }
 .hi.is-reset .pw-wall { animation-duration: 60s !important; }
 .hi.is-done .pw-wall { animation: none; }
-@media (max-width: 640px) { .hi__mark { width: 84vw; } .hi__tag { bottom: 24%; } }
+@media (max-width: 640px) { .hi__mark { width: 88vw; } .hi__tag { bottom: 24%; } }
 @media (prefers-reduced-motion: reduce) { .pw-wall { animation: none; } }
 
 /* ---------- white sections ---------- */

@@ -191,7 +191,7 @@
     return '<div class="hi" aria-hidden="true">' +
       '<div class="pw-wall" data-poster-wall></div><div class="hi__shade"></div><div class="hi__veil"></div>' +
       '' +
-      '<img class="hi__logo" src="assets/img/logo-goldstream.png" alt="" width="774" height="170" decoding="async">' +
+      '<img class="hi__logo" src="assets/img/logo-enm.png" alt="" width="1122" height="107" decoding="async">' +
       '<p class="hi__tag">' + esc(tag) + '</p><canvas class="hi__fx" aria-hidden="true"></canvas><div class="hi__grain"></div></div>';
   }
   function bindIntro(slide) {

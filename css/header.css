@@ -29,7 +29,7 @@ body.menu-open { overflow: hidden; }
   backdrop-filter: blur(10px);
   transition: background 0.45s var(--ease), color 0.45s var(--ease), transform 0.5s var(--ease);
 }
-.nh__logo { position: relative; display: block; width: clamp(128px, 11vw, 190px); height: auto; }
+.nh__logo { position: relative; display: block; width: clamp(150px, 13vw, 230px); height: auto; }
 .nh__logo img { width: 100%; height: auto; transition: opacity 0.4s var(--ease); }
 .nh__logo .is-light { position: absolute; inset: 0; opacity: 0; }
 .nh__nav { display: flex; gap: clamp(26px, 3vw, 48px); }
