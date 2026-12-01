@@ -410,7 +410,7 @@ ul { list-style: none; }
 .hi__fade { position: absolute; inset: 0; z-index: 1; background: #faf8f5; pointer-events: none; }
 /* soft ivory bands at the top and bottom so the menu and the slide numbers read over the posters */
 .hi::before, .hi::after { content: ""; position: absolute; left: 0; right: 0; z-index: 1; pointer-events: none; }
-.hi::before { top: 0; height: 160px; background: linear-gradient(#faf8f5 20%, rgba(250, 248, 245, 0)); }
+.hi::before { top: 0; height: 140px; background: linear-gradient(rgba(250, 248, 245, 0.7), rgba(250, 248, 245, 0.35) 55%, rgba(250, 248, 245, 0)); }
 .hi::after { bottom: 0; height: 140px; background: linear-gradient(rgba(250, 248, 245, 0), #faf8f5 80%); }
 /* while slide 01 shows, the header and the slide numbers turn dark */
 html.is-intro .home .hd:not(.is-scrolled):not(.is-open) { color: #111; }
