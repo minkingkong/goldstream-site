@@ -7,7 +7,7 @@
    the letters and restarts the sequence. */
 (function () {
   "use strict";
-  var SRC = "assets/img/logo-enm.png";
+  var SRC = "assets/img/logo-enm-dark.png"; // ivory first screen, so the dark mark
   var geo = null, waiting = [];
 
   /* find the two word bands and every letter inside them; letters that touch get split

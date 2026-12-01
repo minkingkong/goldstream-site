@@ -354,11 +354,12 @@ ul { list-style: none; }
 }
 
 /* ---------- intro slide (01) — js/intro.js ----------
-   0.1s  black fades up into the tilted poster wall (no bars)
+   0.1s  ivory fades up into the tilted poster wall (no bars)
    0.6s  GOLDSTREAM letters rise one by one, 1.3s ENTERTAINMENT follows
    2.4s  tagline fades in, logo holds until the next slide */
 .hs__slide--dark { background: #000; }
-.hi { position: absolute; inset: 0; overflow: hidden; background: #000; color: #fff; }
+.hs__slide:has(> .hi) { background: #faf8f5; }
+.hi { position: absolute; inset: 0; overflow: hidden; background: #faf8f5; color: #111; }
 .hi__wall { position: absolute; inset: 0; transform: scale(1.12); }
 .pw-wall {
   position: absolute;
@@ -369,12 +370,13 @@ ul { list-style: none; }
   transform: rotate(-6deg) scale(1.12);
   animation: pw-drift 60s linear infinite alternate;
 }
-.pw-wall img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.pw-wall img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; filter: saturate(0.9); }
 @keyframes pw-drift { to { transform: rotate(-6deg) scale(1.12) translate3d(-4%, -3%, 0); } }
 @media (max-width: 860px) { .pw-wall { grid-template-columns: repeat(4, 1fr); gap: 8px; } }
 .hi__shade {
   position: absolute; inset: 0;
-  background: radial-gradient(60% 60% at 50% 50%, rgba(10, 10, 10, 0.45), rgba(10, 10, 10, 0.8));
+  /* a milky veil: posters stay in colour, the middle is calm enough for the dark mark */
+  background: radial-gradient(58% 52% at 50% 50%, rgba(250, 248, 245, 0.92), rgba(250, 248, 245, 0.62) 70%, rgba(250, 248, 245, 0.5));
 }
 .hi__mark {
   position: absolute;
@@ -401,10 +403,22 @@ ul { list-style: none; }
   font-size: clamp(11px, 1vw, 14px);
   font-weight: 500;
   letter-spacing: 0.42em;
-  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+  color: rgba(17, 17, 17, 0.62);
   opacity: 0;
 }
-.hi__fade { position: absolute; inset: 0; z-index: 1; background: #000; pointer-events: none; }
+.hi__fade { position: absolute; inset: 0; z-index: 1; background: #faf8f5; pointer-events: none; }
+/* soft ivory bands at the top and bottom so the menu and the slide numbers read over the posters */
+.hi::before, .hi::after { content: ""; position: absolute; left: 0; right: 0; z-index: 1; pointer-events: none; }
+.hi::before { top: 0; height: 160px; background: linear-gradient(#faf8f5 20%, rgba(250, 248, 245, 0)); }
+.hi::after { bottom: 0; height: 140px; background: linear-gradient(rgba(250, 248, 245, 0), #faf8f5 80%); }
+/* while slide 01 shows, the header and the slide numbers turn dark */
+html.is-intro .home .hd:not(.is-scrolled):not(.is-open) { color: #111; }
+html.is-intro .home .hd:not(.is-scrolled):not(.is-open) .hd__logo .is-dark { opacity: 1; }
+html.is-intro .home .hd:not(.is-scrolled):not(.is-open) .hd__logo .is-light { opacity: 0; }
+html.is-intro .hd:not(.is-open) .hd__burger span { background: #111; }
+html.is-intro .hs__num { color: #111; }
+html.is-intro .hs__gauge { filter: invert(1); }
 
 .hi.is-play .hi__wall { transform: none; transition: transform 5s cubic-bezier(0.22, 1, 0.36, 1) 0.1s; }
 .hi.is-play .hi__fade { opacity: 0; transition: opacity 1.4s cubic-bezier(0.33, 1, 0.68, 1) 0.1s; }

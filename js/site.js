@@ -160,7 +160,7 @@
          logo letters rise one by one */
       '<div class="hi" aria-hidden="true">' +
       '<div class="hi__wall"><div class="pw-wall" data-poster-wall></div></div><div class="hi__shade"></div>' +
-      '<div class="hi__mark"><img class="hi__logo" src="assets/img/logo-enm.png" alt="" width="1122" height="107" decoding="async"></div>' +
+      '<div class="hi__mark"><img class="hi__logo" src="assets/img/logo-enm-dark.png" alt="" width="1122" height="107" decoding="async"></div>' +
       '<p class="hi__tag">' + esc(home.heroTagline || "이야기를 현실로 만듭니다") + "</p>" +
       '<div class="hi__fade"></div></div>' +
       '<p class="sr-only">' + esc(home.heroTitle || "GOLDSTREAM ENTERTAINMENT") + "</p>";
@@ -274,6 +274,8 @@
     function markActive() {
       current = realIndex(pos);
       slides.forEach(function (s, i) { s.classList.toggle("is-active", i === current); s.inert = i !== current; });
+      /* the ivory intro (01) needs a dark header and dark slide numbers; work slides keep the light ones */
+      document.documentElement.classList.toggle("is-intro", !!slides[current].querySelector(".hi"));
       btns.forEach(function (b, i) {
         b.classList.toggle("is-active", i === current);
         b.setAttribute("aria-current", i === current ? "true" : "false");
