@@ -778,3 +778,5 @@ html { scrollbar-gutter: stable; }
 
 /* Korean section label: no wide tracking (it is spaced for English capitals) */
 .statement .k { letter-spacing: 0.02em; font-size: 13px; }
+/* nine menu items: tighter gaps on small laptops and tablets so the menu never runs into the logo */
+@media (max-width: 1080px) { .hd__nav { gap: 18px; } .hd__nav a { letter-spacing: 0.1em; } }
