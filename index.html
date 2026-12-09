@@ -29,7 +29,7 @@
   </script>
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/PretendardVariable.woff2" crossorigin />
   <link rel="stylesheet" href="css/header.css?v=d600594ffb" />
-  <link rel="stylesheet" href="css/style.css?v=51abbcc2f3" />
+  <link rel="stylesheet" href="css/style.css?v=db877effef" />
 </head>
 <body class="home" id="top">
   <header class="hd" id="hd">
@@ -87,8 +87,33 @@
     </div>
   </footer>
 
+  <!-- 신인 배우 공개 오디션 notice (js/popup.js) -->
+  <div class="ap" id="ap" role="dialog" aria-modal="true" aria-labelledby="ap-t" hidden>
+    <div class="ap__bd" data-close></div>
+    <div class="ap__box">
+      <button class="ap__x" type="button" aria-label="닫기" data-close><span aria-hidden="true">×</span></button>
+      <div class="ap__scroll">
+        <img class="ap__img" src="assets/img/audition/poster.webp" width="960" height="548" alt="GOLDSTREAM ENM 신인 배우 공개 오디션. 신인 배우를 찾습니다. 오디션은 수시로 접수합니다. 골드스트림 ENM이 함께 작품을 만들어갈 신인 배우를 모집합니다. 연기 경력이 없어도 지원할 수 있습니다." />
+        <h2 class="sr-only" id="ap-t">신인 배우 공개 오디션</h2>
+        <dl class="ap__dl">
+          <div><dt>모집 분야</dt><dd>신인 배우</dd></div>
+          <div><dt>접수 기간</dt><dd>상시 접수</dd></div>
+          <div><dt>제출 자료</dt><dd>이름, 연락처, 프로필 사진, 1분 내외 자기소개 또는 자유연기 영상</dd></div>
+          <div><dt>지원 방법</dt><dd><a href="mailto:kim@goldstream.kr?subject=%5B%EC%8B%A0%EC%9D%B8%20%EB%B0%B0%EC%9A%B0%20%EC%98%A4%EB%94%94%EC%85%98%20%EC%A7%80%EC%9B%90%5D%20%EC%9D%B4%EB%A6%84">kim@goldstream.kr</a> 로 이메일 접수</dd></div>
+          <div><dt>오디션 안내</dt><dd>서류 검토 후 오디션 대상자에게 개별 연락드립니다</dd></div>
+        </dl>
+        <a class="ap__cta" href="mailto:kim@goldstream.kr?subject=%5B%EC%8B%A0%EC%9D%B8%20%EB%B0%B0%EC%9A%B0%20%EC%98%A4%EB%94%94%EC%85%98%20%EC%A7%80%EC%9B%90%5D%20%EC%9D%B4%EB%A6%84">이메일로 지원하기</a>
+      </div>
+      <div class="ap__ft">
+        <button type="button" data-today>오늘 하루 보지 않기</button>
+        <button type="button" data-close>닫기</button>
+      </div>
+    </div>
+  </div>
+
   <script src="js/intro.js?v=d64898962b"></script>
   <script src="js/en.js?v=02b09120b9"></script>
   <script src="js/site.js?v=fd1c1111da"></script>
+  <script src="js/popup.js?v=106b2b7431"></script>
 </body>
 </html>
