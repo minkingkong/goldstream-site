@@ -574,57 +574,43 @@ html.ar-lock, html.ar-lock body { overflow: hidden; }
   .lx__d { font-size: 15px; }
 }
 
-/* ---------- SHOP (shop.html) — the ORÉVE film fills the first screen (no sound), then the title and what the shop is,
-   the Moisture1004 set as three described products and one price line, then how to use it and how to buy.
-   Weights stop at 600, no tracked capitals, no negative tracking below display sizes; spacing on a 4px grid. ---------- */
-.sp-hero { position: relative; height: min(calc(100svh - var(--nh-h)), 56.25vw); min-height: 200px; overflow: hidden; background: #111; }
-.sp-hero video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.sp { max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 88px) var(--pad) clamp(64px, 9vw, 128px); }
-.sp-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(32px, 5vw, 80px); align-items: end; }
-.sp-t { font-size: clamp(48px, 6vw, 80px); font-weight: 600; line-height: 1; letter-spacing: -0.01em; }
-.sp-brand { margin-top: 16px; font-size: 15px; color: var(--mute); word-break: keep-all; }
-.sp-brand b { margin-right: 8px; font-weight: 600; color: var(--ink); }
-.sp-head__tx p { font-size: 16px; line-height: 1.75; color: #444; word-break: keep-all; }
-.sp-head__tx p + p { margin-top: 12px; }
-.sp-head__tx b { font-weight: 600; color: var(--ink); }
-.sp-sec { margin-top: clamp(56px, 8vw, 104px); }
-.sp-sec__hd { max-width: 760px; padding-top: 24px; border-top: 1px solid var(--ink); }
-.sp-sub { font-size: 14px; font-weight: 500; color: var(--gold); }
-.sp-h { margin-top: 8px; font-size: clamp(22px, 2.2vw, 28px); font-weight: 600; line-height: 1.35; word-break: keep-all; }
-.sp-desc { margin-top: 12px; font-size: 16px; line-height: 1.75; color: #444; word-break: keep-all; }
-.sp-items { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; margin: 40px 0 0; padding: 0; }
-.sp-it img { display: block; width: 100%; height: auto; aspect-ratio: 276 / 284; object-fit: contain; background: #fff; border: 1px solid rgba(17, 17, 17, 0.08); border-radius: 4px; }
-.sp-it__tx { margin-top: 16px; }
-.sp-it__no { font-size: 13px; font-weight: 500; color: var(--mute); }
-.sp-it b { display: block; margin-top: 4px; font-size: 18px; font-weight: 600; }
-.sp-it span { display: block; margin-top: 4px; font-size: 14px; color: var(--mute); }
-.sp-it__d { margin-top: 12px; font-size: 15px; line-height: 1.7; color: #444; word-break: keep-all; }
-.sp-it em { display: block; margin-top: 12px; font-style: normal; font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.sp-it s, .sp-total s { margin-right: 8px; color: var(--faint); font-weight: 400; }
-.sp-total { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; margin-top: 48px; padding: 24px 0; border-top: 1px solid rgba(17, 17, 17, 0.1); border-bottom: 1px solid rgba(17, 17, 17, 0.1); }
-.sp-total__p { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 20px; }
-.sp-total__p span { font-size: 15px; color: var(--mute); }
-.sp-total__p strong { font-size: clamp(36px, 4vw, 52px); font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; white-space: nowrap; box-shadow: inset 0 -4px 0 var(--gold); }
-.pg .sp-buy { display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 32px; background: var(--ink); color: #fff; font-size: 16px; font-weight: 500; border-radius: 4px; transition: background-color 0.3s; }
-.pg .sp-buy:hover { background: var(--gold); }
-.sp-buy i, .sp-link i { font-style: normal; }
-.sp-buy:focus-visible, .sp-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-.sp-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px clamp(32px, 5vw, 80px); }
-.sp-info > div { padding-top: 24px; border-top: 1px solid var(--ink); }
-.sp-info .sp-h { margin-top: 0; }
-.sp-steps { list-style: none; counter-reset: st; margin: 20px 0 0; padding: 0; }
-.sp-steps li { counter-increment: st; display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: 12px; padding: 16px 0; border-bottom: 1px solid #eee; }
-.sp-steps li::before { content: counter(st); grid-row: 1 / 3; display: grid; place-items: center; width: 28px; height: 28px; border: 1px solid var(--line); border-radius: 14px; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.sp-steps b { font-size: 16px; font-weight: 600; }
-.sp-steps span { margin-top: 4px; font-size: 15px; line-height: 1.65; color: #555; word-break: keep-all; }
-.pg .sp-link { display: inline-flex; gap: 8px; margin-top: 20px; font-size: 15px; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--ink); padding-bottom: 2px; transition: color 0.3s, border-color 0.3s; }
-.pg .sp-link:hover { color: var(--gold); border-color: var(--gold); }
-@media (max-width: 860px) {
-  .sp-head { grid-template-columns: 1fr; }
-  .sp-items { grid-template-columns: 1fr; gap: 32px; }
-  .sp-it { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: start; }
-  .sp-it__tx { margin-top: 0; }
-  .sp-total { flex-direction: column; align-items: stretch; }
-  .pg .sp-buy { justify-content: center; }
-  .sp-info { grid-template-columns: 1fr; }
+/* ---------- SHOP (shop.html) — the ORÉVE film fills the first screen (no sound); each product then gets a full-width band in its label colour (gold, green, blush) */
+html body.sp-page { --pad: clamp(20px, 4vw, 72px); font-size: 18px; }
+.sp-page h1, .sp-page h2, .sp-page h3 { text-wrap: balance; word-break: keep-all; color: inherit; margin: 0; }
+.sp-page p, .sp-page li, .sp-page span { word-break: keep-all; }
+.sp-page s { opacity: .5; font-weight: 400; margin-right: 8px; }
+.sp-page .buy { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 0 36px; font-size: 18px; font-weight: 600; border-radius: 4px; transition: background-color .3s, color .3s; }
+.sp-page .buy i { font-style: normal; }
+.sp-page .buy:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.sp-page .steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+.sp-page .steps li { counter-increment: s; display: grid; grid-template-columns: 56px minmax(0, 1fr); padding: 24px 0; border-top: 1px solid var(--rule, rgba(0,0,0,.12)); }
+.sp-page .steps li::before { content: counter(s); grid-row: span 2; font-size: 32px; font-weight: 600; line-height: 1; color: var(--accent, #9a7a45); font-variant-numeric: tabular-nums; }
+.sp-page .steps b { font-size: 22px; font-weight: 600; } .sp-page .steps span { margin-top: 6px; font-size: 18px; line-height: 1.7; opacity: .78; }
+@media (max-width: 860px) { .sp-page { font-size: 17px; } .sp-page .buy { width: 100%; } .sp-page .steps b { font-size: 19px; } .sp-page .steps span { font-size: 16px; } }
+
+.sp-page { --accent: #141414; color: #141414; }
+.sp-page .film { height: calc(100svh - var(--nh-h)); min-height: 360px; background: #111; } .sp-page .film video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sp-page .open { text-align: center; padding: clamp(72px, 9vw, 144px) var(--pad); }
+.sp-page .open p.t { font-size: 18px; color: #7a6a4c; } .sp-page .open h1 { margin-top: 16px; font-size: clamp(48px, 7vw, 112px); font-weight: 600; line-height: 1.06; }
+.sp-page .open .d { margin: 28px auto 0; max-width: 38em; font-size: clamp(18px, 1.4vw, 22px); line-height: 1.8; color: #3a3a3a; }
+.sp-page .open .chips { margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.sp-page .open .chips a { padding: 14px 24px; border-radius: 30px; font-size: 17px; font-weight: 600; } .sp-page .chips .m { background: #efe4c8; } .sp-page .chips .f { background: #d9ecdf; } .sp-page .chips .b { background: #f3dfd9; }
+.sp-page .bd { padding: clamp(64px, 8vw, 128px) var(--pad); display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 48px; align-items: center; }
+.sp-page .bd.m { background: #efe4c8; } .sp-page .bd.f { background: #d9ecdf; } .sp-page .bd.b { background: #f3dfd9; }
+.sp-page .bd img { height: min(72svh, 680px); width: auto; mix-blend-mode: multiply; } .sp-page .bd .sm { height: 280px; border-radius: 12px; }
+.sp-page .bd .l { text-align: right; } .sp-page .bd .r0 { font-size: 18px; font-weight: 600; opacity: .7; }
+.sp-page .bd h2 { margin-top: 10px; font-size: clamp(34px, 3.6vw, 60px); font-weight: 600; line-height: 1.12; }
+.sp-page .bd .sp { margin-top: 10px; font-size: 18px; opacity: .7; }
+.sp-page .bd .d { font-size: clamp(18px, 1.35vw, 21px); line-height: 1.8; max-width: 24em; }
+.sp-page .bd .p { margin-top: 20px; font-size: clamp(28px, 2.4vw, 40px); font-weight: 600; font-variant-numeric: tabular-nums; }
+.sp-page .sum { padding: clamp(72px, 9vw, 144px) var(--pad); text-align: center; background: #141414; color: #fff; }
+.sp-page .sum p { font-size: 20px; opacity: .75; } .sp-page .sum strong { display: block; margin-top: 12px; font-size: clamp(64px, 10vw, 168px); line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sp-page .sum .buy { margin-top: 40px; background: #fff; color: #141414; } .sp-page .sum .buy:hover { background: #efe4c8; }
+.sp-page .how { padding: clamp(72px, 9vw, 144px) var(--pad); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px clamp(40px, 6vw, 120px); --accent: #7a6a4c; }
+.sp-page .how h2 { font-size: clamp(28px, 2.8vw, 44px); font-weight: 600; margin-bottom: 24px; } .sp-page .how .ab { grid-column: 1 / -1; color: #777; font-size: 17px; line-height: 1.7; }
+@media (max-width: 960px) {
+  .sp-page .film { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
+  .sp-page .bd { grid-template-columns: 1fr; text-align: center; gap: 24px; } .sp-page .bd .l { text-align: center; } .sp-page .bd .d { margin: 0 auto; }
+  .sp-page .bd img { height: 380px; justify-self: center; } .sp-page .bd .sm { height: 200px; }
+  .sp-page .how { grid-template-columns: 1fr; }
 }
