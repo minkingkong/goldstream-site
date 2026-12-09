@@ -19,7 +19,7 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/PretendardVariable.woff2" crossorigin />
   <link rel="stylesheet" href="css/header.css?v=d600594ffb" />
-  <link rel="stylesheet" href="css/pages.css?v=9603af11f7" />
+  <link rel="stylesheet" href="css/pages.css?v=5172b40c68" />
 </head>
 <body id="top" class="pg nh-page sp-page">
   <header class="nh" id="nh">
@@ -46,34 +46,49 @@
 
   <main class="sp">
     <header class="sp-head">
-      <p class="sp-k">GOLDSTREAM ENM</p>
       <h1 class="sp-t">SHOP</h1>
-      <p class="sp-lead">골드스트림 ENM이 소개하는 헤어 · 두피 케어 제품입니다.</p>
+      <p class="sp-lead">오레브 샴푸 영상, 그리고 모이스처1004로 꾸린 3개월 두피 케어 세트</p>
     </header>
 
-    <section class="sp-film" aria-label="오레브 샴푸 영상">
-      <div class="sp-film__box">
-        <video id="sp-video" src="assets/video/oreve-film.mp4" poster="assets/img/shop/oreve/film-poster.webp" autoplay muted loop playsinline preload="metadata" width="1280" height="720"></video>
+    <section class="sp-sec" aria-labelledby="sp-oreve">
+      <div class="sp-sec__hd">
+        <h2 class="sp-h" id="sp-oreve">ORÉVE 오레브</h2>
+        <p class="sp-sub">두피부터 건강하게, 손상 케어까지</p>
+      </div>
+      <div class="sp-film">
+        <video id="sp-video" src="assets/video/oreve-film.mp4" poster="assets/img/shop/oreve/film-poster.webp" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="오레브 샴푸 영상"></video>
         <button class="sp-snd" id="sp-snd" type="button" aria-pressed="false">소리 켜기</button>
       </div>
-      <p class="sp-cap"><b>ORÉVE 오레브</b> 두피부터 건강하게, 손상 케어까지</p>
     </section>
 
-    <section class="sp-item" aria-labelledby="sp-set">
-      <div class="sp-item__img">
-        <img src="assets/img/shop/moisture/set.webp" alt="두피 고민 3개월 케어 세트: 모이스처1004 700ml, 모이스처 패밀리샴푸 1000ml 50% 할인, 제이디 샴푸브러쉬 증정, 94,000원" width="1088" height="1226" loading="lazy" />
+    <section class="sp-sec" aria-labelledby="sp-set">
+      <div class="sp-sec__hd">
+        <h2 class="sp-h" id="sp-set">두피 고민, 3개월 케어 세트</h2>
+        <p class="sp-sub">탈모 · 건성 · 지성 · 비듬 · 각질</p>
+        <p class="sp-offer">모이스처1004를 사면 패밀리샴푸는 50% 할인, 샴푸브러쉬는 함께 드립니다</p>
       </div>
-      <div class="sp-item__info">
-        <p class="sp-tag">탈모 · 건성 · 지성 · 비듬 · 각질</p>
-        <h2 class="sp-name" id="sp-set">두피 고민,<br>3개월 케어 세트</h2>
-        <p class="sp-offer">모이스처1004 구매 시 패밀리샴푸 <b>50% 할인</b> + 샴푸브러쉬 <b>증정</b></p>
-        <ul class="sp-list">
-          <li><div><b>모이스처1004</b><span>700ml</span></div><em>64,000원</em></li>
-          <li><div><b>모이스처 패밀리샴푸</b><span>1000ml · 50% 할인</span></div><em><s>60,000원</s> 30,000원</em></li>
-          <li><div><b>제이디 샴푸브러쉬</b><span>추가 증정</span></div><em>증정</em></li>
-        </ul>
-        <div class="sp-price"><span>정상가 <s>124,000원</s></span><strong>94,000원</strong></div>
-        <a class="sp-buy" href="contact.html">구매 문의하기 <i>→</i></a>
+
+      <ul class="sp-items">
+        <li class="sp-it">
+          <img src="assets/img/shop/moisture/p1.webp" alt="모이스처1004 700ml 펌프 용기" width="276" height="284" loading="lazy" />
+          <div class="sp-it__tx"><b>모이스처1004</b><span>700ml</span><em>64,000원</em></div>
+        </li>
+        <li class="sp-it">
+          <img src="assets/img/shop/moisture/p2.webp" alt="모이스처 패밀리샴푸 1000ml 용기" width="276" height="284" loading="lazy" />
+          <div class="sp-it__tx"><b>모이스처 패밀리샴푸</b><span>1000ml · 50% 할인</span><em><s>60,000원</s>30,000원</em></div>
+        </li>
+        <li class="sp-it">
+          <img src="assets/img/shop/moisture/p3.webp" alt="분홍색 실리콘 샴푸브러쉬" width="276" height="284" loading="lazy" />
+          <div class="sp-it__tx"><b>제이디 샴푸브러쉬</b><span>세트 구매 시 증정</span><em>증정</em></div>
+        </li>
+      </ul>
+
+      <div class="sp-total">
+        <div class="sp-total__p">
+          <span>정상가 <s>124,000원</s></span>
+          <strong>94,000원</strong>
+        </div>
+        <a class="sp-buy" href="contact.html">구매 문의하기 <i aria-hidden="true">→</i></a>
       </div>
     </section>
   </main>
