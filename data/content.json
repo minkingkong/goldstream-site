@@ -53,7 +53,7 @@
       "label": "PRODUCTION",
       "title": "영화·드라마 제작",
       "lead": "기획부터 투자, 제작까지. 좋은 이야기가 작품이 되는 모든 과정을 함께합니다.",
-      "image": "assets/img/hero/pine.jpg",
+      "image": "assets/img/works/pine-wide.jpg",
       "cardLead": "기획부터 투자, 제작까지. 좋은 이야기가 작품이 되는 모든 과정을 함께합니다."
     },
     {
@@ -318,7 +318,7 @@
       "dateLabel": "Upcoming, 2027 · Disney+",
       "year": 2027,
       "format": "드라마 시리즈",
-      "image": "assets/img/1789518254143--.png",
+      "image": "assets/img/works/code-poster.jpg",
       "video": "",
       "synopsis": "불법과 편법을 오가는 속물 변호사 윤태주가 소원을 이뤄준다는 정체불명의 앱 '코드'에 초대되면서 벌어지는 미스터리 범죄 스릴러. 검사 출신으로 대형 로펌 파트너 자리를 노리던 그는, 앱의 초대장을 받은 뒤 걷잡을 수 없는 욕망의 소용돌이에 빠져든다.",
       "credits": {
@@ -341,7 +341,7 @@
           "url": "https://www.heraldmuse.com/article/10817347"
         }
       ],
-      "heroImage": "assets/img/hero/code.jpg"
+      "heroImage": "assets/img/works/code-wide.jpg"
     },
     {
       "id": "forbidden",
@@ -351,7 +351,7 @@
       "dateLabel": "Upcoming, 2027 · KBS2",
       "year": 2027,
       "format": "드라마 시리즈",
-      "image": "assets/img/forbidden-poster.jpg",
+      "image": "assets/img/works/forbidden-poster.jpg",
       "video": "",
       "synopsis": "30년 전 버스 사고로 친구의 삶을 대신 살게 된 차유경. 가짜 신분으로 재벌가 며느리가 된 그녀가 제국의 정점에 오르려는 순간, 죽은 줄만 알았던 딸 은파가 나타난다. 가짜 신분으로 금지된 제국에 들어간 엄마와 진실을 쫓는 딸이 마주하며 시작되는 모녀의 복수와 구원, 그리고 속죄의 이야기.",
       "credits": {
@@ -361,7 +361,7 @@
         "플랫폼": "KBS2 (2026 촬영, 2027 방송 예정)"
       },
       "links": [],
-      "heroImage": "assets/img/hero/forbidden-card.jpg"
+      "heroImage": "assets/img/works/forbidden-wide.jpg"
     },
     {
       "id": "pine",
@@ -371,7 +371,7 @@
       "dateLabel": "Released, 2025 · Disney+",
       "year": 2025,
       "format": "드라마 시리즈",
-      "image": "assets/img/1789518301734--.png",
+      "image": "assets/img/works/pine-poster.jpg",
       "video": "https://www.youtube.com/watch?v=i7mT2uIkWLY",
       "synopsis": "1974년, 신안 앞바다에서 발견된 해저 유물을 둘러싸고 저마다의 욕심을 품은 자들이 모여든다. 유물을 차지하기 위해 물불 가리지 않는 거친 인간 군상의 이야기. 윤태호 작가의 웹툰 「파인」이 원작.",
       "credits": {
@@ -394,7 +394,7 @@
           "url": "https://www.hankookilbo.com/News/Read/A2025071913210005946"
         }
       ],
-      "heroImage": "assets/img/hero/pine.jpg"
+      "heroImage": "assets/img/works/pine-wide.jpg"
     },
     {
       "id": "suanara",
