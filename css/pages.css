@@ -574,7 +574,7 @@ html.ar-lock, html.ar-lock body { overflow: hidden; }
   .lx__d { font-size: 15px; }
 }
 
-/* ---------- SHOP (shop.html) — a brand-store product page: photos on ivory left, buy box right (options, quantity, total), then set contents, how to use, FAQ, other product */
+/* ---------- SHOP (shop.html) — brand-store product pages (shampoo set, collagen mask): photos on ivory left, buy box right, then details */
 html body.sz { background: #fff; }
 .sz h1, .sz h2, .sz h3, .sz p, .sz dl, .sz figure, .sz ol, .sz ul { margin: 0; padding: 0; color: inherit; }
 .sz .wrap { width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 var(--pad); }
@@ -582,6 +582,17 @@ html body.sz { background: #fff; }
 .sz .crumb a:hover { color: var(--ink); }
 .sz .crumb span { margin: 0 8px; color: var(--line); }
 
+.sz .crumb .on { color: var(--ink); }
+.sz .prod + .prod { margin-top: clamp(100px, 14vh, 160px); padding-top: clamp(48px, 7vh, 80px); border-top: 1px solid var(--ink); scroll-margin-top: var(--nh-h, 84px); }
+.sz .prod { scroll-margin-top: var(--nh-h, 84px); }
+.sz .use.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sz .info { margin-top: 28px; border-top: 1px solid var(--ink); }
+.sz .info div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 15px; line-height: 1.7; }
+.sz .info dt { font-weight: 700; }
+.sz .info dd { margin: 0; color: #555; }
+.sz .for { margin-top: 28px; border-top: 1px solid var(--ink); list-style: none; }
+.sz .for li { padding: 18px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.6; }
+.sz .for li::before { content: "✓"; margin-right: 12px; color: var(--gold); font-weight: 800; }
 /* top: gallery + buy box */
 .sz .pdp { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 96px); align-items: start; }
 .sz .gal { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; }
@@ -663,6 +674,9 @@ html body.sz { background: #fff; }
 .sz .bar { display: none; }
 
 @media (max-width: 960px) {
+  .sz .use.four { grid-template-columns: 1fr; }
+  .sz .info div { grid-template-columns: 96px minmax(0, 1fr); }
+  .sz .crumb { overflow-x: auto; white-space: nowrap; }
   .sz .pdp, .sz .two { grid-template-columns: 1fr; }
   .sz .buy { position: static; }
   .sz .gal { grid-template-columns: 1fr; }
